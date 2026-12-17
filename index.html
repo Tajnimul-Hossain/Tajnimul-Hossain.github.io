@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
-  <title>Tajnimul Hossain | Aerial Robotics</title>
-  <meta name="description" content="Tajnimul Hossain is an EEE graduate from North South University and a former research assistant at NIRO Lab, working on drone swarms, CubeSat radio links and CFD." />
+  <title>Tajnimul Hossain | Robotics &amp; EEE Engineer</title>
+  <meta name="description" content="Tajnimul Hossain is a robotics and EEE engineer from Dhaka: drones, embedded systems, RF and communications, and simulation. Open to engineering roles, research positions and contract work." />
   <meta name="theme-color" content="#2563EB" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Tajnimul Hossain | Aerial Robotics" />
+  <meta property="og:title" content="Tajnimul Hossain | Robotics &amp; EEE Engineer" />
   <meta property="og:description" content="Former research assistant at NIRO Lab, North South University: drone swarms, CubeSat radio links and CFD." />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://tajnimul-hossain.github.io/" />
@@ -223,6 +223,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .project-media--plot:hover img { transform: none; }
 .project--text { grid-template-columns: 1fr; }
 .project--text .project-desc { max-width: 68ch; }
+.highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.highlight { margin: 0; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.highlight a { display: block; background: var(--bg-alt); }
+.highlight img { width: 100%; height: auto; display: block; }
+.highlight--poster img { max-height: 560px; width: auto; margin: 0 auto; }
+.highlight figcaption { padding: 14px 18px 16px; font-size: 15px; line-height: 1.5; }
+.highlight figcaption strong { display: block; margin-bottom: 2px; }
+.highlight figcaption small { color: var(--text-soft); font-size: 13px; }
+@media (max-width: 760px) { .highlights { grid-template-columns: 1fr; } }
 .project-note { font-size: 13.5px; color: var(--text-soft); margin: 14px 0 0; font-style: italic; }
 .skills-grid.skills-grid--three { grid-template-columns: repeat(3, 1fr); }
 
@@ -323,13 +332,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
         <canvas class="hero-canvas" id="swarmCanvas" aria-hidden="true"></canvas>
         <div class="container home-hero-inner">
           <div class="hero-text">
-            <p class="hero-eyebrow anim" style="--d:.05s">Robotics &amp; Intelligent Systems</p>
+            <p class="hero-eyebrow anim" style="--d:.05s">Robotics &amp; EEE Engineer</p>
             <h1 class="hero-title anim" style="--d:.12s">Tajnimul Hossain</h1>
-            <p class="hero-subtitle anim" style="--d:.20s">Drone Swarms · CubeSat Radio · CFD</p>
+            <p class="hero-subtitle anim" style="--d:.20s">Drones · Embedded Systems · RF &amp; Comms · Simulation</p>
             <p class="hero-intro anim" style="--d:.28s">
-              EEE graduate from North South University and, until October 2026, research assistant at NIRO Lab.
-              I work on multi-drone flight, from simulation to real hardware, and on the radio
-              links of a 3U CubeSat.
+              EEE graduate from North South University. I've taken multi-drone flight from simulation
+              to outdoor tests and built the radio links of a 3U CubeSat. Open to engineering roles,
+              research positions and contract work, remote or on-site.
             </p>
             <div class="hero-affiliations anim" style="--d:.36s" aria-label="Affiliations">
               <img class="aff-nsu" src="assets/nsu-logo.png" alt="North South University" width="600" height="600" />
@@ -338,6 +347,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
             <!-- EDIT: point this at your LinkedIn, or leave as #contact to scroll down -->
             <a href="#contact" class="btn btn-primary btn-lg anim" style="--d:.44s">Connect with me</a>
+            <a href="assets/Tajnimul_Hossain_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-lg anim" style="--d:.50s; margin-left:10px">Résumé (PDF)</a>
           </div>
 
           <!-- EDIT: replace assets/profile.jpg with your portrait (keep the filename).
@@ -362,12 +372,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             I studied Electrical &amp; Electronic Engineering at North South University, with a
             specialization in robotics. Most of my work is on drones that fly together: formation
             control and collision avoidance in CoppeliaSim, then helping fly the team's three Pixhawk quadcopters outdoors on waypoint missions, and a simulation that matches those flights. I also worked on the radio side of NSU-AI-SAT, a 3U CubeSat, and
-            ran CFD for the lab's ring-wing VTOL airframes. What survives the move from simulation
-            to real hardware is what interests me most.
+            ran CFD for the lab's ring-wing VTOL airframes. I like work where the
+            result has to hold up on real hardware, whatever the field.
           </p>
           <ul class="about-facts about-facts--two">
-            <li class="fact"><span class="fact-key">Role</span><span class="fact-val">Research Assistant, NIRO Lab (May–Oct 2026)</span></li>
-            <li class="fact"><span class="fact-key">Focus</span><span class="fact-val">Multi-drone systems</span></li>
+            <li class="fact"><span class="fact-key">Last role</span><span class="fact-val">Research Assistant, NIRO Lab (May–Oct 2026)</span></li>
+            <li class="fact"><span class="fact-key">Looking for</span><span class="fact-val">Engineering, research or contract work</span></li>
           </ul>
         </div>
 
@@ -395,11 +405,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             <p class="ri-desc">
               Advised by Dr. Shahnewaz Siddique, Lab Director. I worked on the lab's 3-drone swarm,
               co-designed the frequency plan for the NSU-AI-SAT CubeSat and built its GNU Radio
-              signal chains, and ran CFD on the lab's ring-wing VTOL airframes.
+              signal chains, and ran CFD on the lab's ring-wing VTOL airframes. In December 2026 I
+              demonstrated the CubeSat to the Minister of Science and Technology at NSU Tech Transfer Day.
             </p>
           </div>
 
-          <h3 class="subhead">Research interests</h3>
+          <h3 class="subhead">Areas I work in</h3>
           <div class="research-grid">
             <article class="research-card">
               <h3>Artificial Intelligence &amp; Robotics</h3>
@@ -446,7 +457,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
                   In flight, a single M9N GPS cut positioning error from 6–10 m (M6/M8N) to 2–4 m;
                   in separate tests, dual M9N reached 1–2 m and an RTK base station 0.5–1 m. In a simulated light show the drones never
                   came within 2.2 m of each other. Built for spraying or feed dispensing; flight
-                  tests used LED payloads.
+                  tests used LED payloads. The project, NIRO Falcons, was selected for the
+                  Bangladesh Innovates Pavilion at CES 2027 in Las Vegas.
                 </p>
                 <ul class="tech" aria-label="Technologies used">
                   <li>CoppeliaSim</li><li>Python</li><li>ArduPilot</li><li>Pixhawk 2.4.8</li><li>M9N GPS</li><li>Raspberry Pi</li>
@@ -457,7 +469,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </a>
 
           <a class="project-link" href="https://github.com/Tajnimul-Hossain/nsu-ai-sat-comms" target="_blank" rel="noopener" aria-label="NSU-AI-SAT CubeSat radio links, view on GitHub">
-            <article class="project project--text">
+            <article class="project project--reverse">
+              <figure class="project-media">
+                <img src="assets/cubesat-tech-transfer-day.jpg" alt="NSU-AI-SAT shown to the Minister of Science and Technology at NSU Tech Transfer Day 2026" loading="lazy" />
+              </figure>
               <div class="project-body">
                 <p class="project-index">Project 02</p>
                 <h3 class="project-title">NSU-AI-SAT: CubeSat Radio Links</h3>
@@ -467,7 +482,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
                   and built the GNU Radio signal chains for the satellite and the ground station, checking
                   QPSK modulation, carrier and timing recovery, and S-band burst timing. Under the team's
                   link budget, the 1 Mbps S-band downlink closes with 16.5 dB of margin at 24° elevation
-                  and sends a full 156 Mbit observation in one pass.
+                  and sends a full 156 Mbit observation in one pass. In December 2026 I demonstrated
+                  the CubeSat to the Minister of Science and Technology at NSU Tech Transfer Day.
                 </p>
                 <ul class="tech" aria-label="Technologies used">
                   <li>GNU Radio</li><li>SDR</li><li>UHF/VHF</li><li>S-band</li><li>QPSK</li>
@@ -477,7 +493,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </a>
 
           <a class="project-link" href="https://github.com/Tajnimul-Hossain/kingfisher-ringwing-cfd" target="_blank" rel="noopener" aria-label="Project Kingfisher, view on GitHub">
-            <article class="project project--reverse">
+            <article class="project">
               <figure class="project-media project-media--plot">
                 <img src="assets/kingfisher-forces.png" alt="Force history from the SimScale CFD run" loading="lazy" />
               </figure>
@@ -499,7 +515,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </a>
 
           <a class="project-link" href="https://github.com/Tajnimul-Hossain/vit-cifar-pytorch" target="_blank" rel="noopener" aria-label="Vision Transformer, view on GitHub">
-            <article class="project">
+            <article class="project project--reverse">
               <figure class="project-media project-media--plot">
                 <img src="assets/vit-cifar10.png" alt="CIFAR-10 training curves" loading="lazy" />
               </figure>
@@ -519,6 +535,31 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
               </div>
             </article>
           </a>
+        </div>
+
+        <div class="block reveal">
+          <h2 class="block-title">Highlights</h2>
+          <div class="highlights">
+            <figure class="highlight">
+              <a href="assets/tech-transfer-day-pid.jpg" target="_blank" rel="noopener">
+                <img src="assets/tech-transfer-day-pid.jpg" alt="The Minister of Science and Technology and of Posts, Telecommunications and ICT at the NIRO Lab stall, Tech Transfer Day 2026" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong>Tech Transfer Day 2026, North South University</strong>
+                We demonstrated NIRO Lab's drones and the NSU-AI-SAT CubeSat to the Minister of Science and Technology and of Posts, Telecommunications and ICT, Faqir Mahbub Anam (12 Dec 2026).
+                <br /><small>Photo: PID</small>
+              </figcaption>
+            </figure>
+            <figure class="highlight highlight--poster">
+              <a href="assets/ces-2027-bangladesh-innovates.jpg" target="_blank" rel="noopener">
+                <img src="assets/ces-2027-bangladesh-innovates.jpg" alt="Bangladesh Innovates at CES 2027 poster listing NIRO Falcons, NSU, as innovation 15" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong>Selected for CES 2027, Las Vegas</strong>
+                NIRO Falcons, our agricultural drone swarm, is one of 16 projects selected for the Bangladesh Innovates Pavilion organised by BSIA and Silicon River.
+              </figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="block reveal">
@@ -557,12 +598,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       <div class="container contact-inner">
         <h2 class="block-title">Let's Connect</h2>
         <p class="contact-text reveal">
-          Working on drones, small satellites or anything that has to fly for real? I would like to hear about it.
+          Hiring, looking for a collaborator, or working on something that has to fly or transmit for real? I'd like to hear about it.
         </p>
         <div class="contact-actions reveal">
           <a href="mailto:tajnimulhossain@gmail.com" class="btn btn-primary">Email</a>
           <a href="https://www.linkedin.com/in/tajnimulhossain" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
           <a href="https://github.com/Tajnimul-Hossain" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          <a href="assets/Tajnimul_Hossain_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Résumé (PDF)</a>
+          <a href="assets/Tajnimul_Hossain_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">Academic CV (PDF)</a>
         </div>
       </div>
     </section>
